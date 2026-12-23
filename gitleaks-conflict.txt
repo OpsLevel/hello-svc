@@ -1,1 +1,1 @@
-mine
+client_secret = "WuOccTPqjuGeXVx6o366MmHnKZf2agV4mvGFPl6jh77PcqAySjBYLGr4KHIXrstF"
